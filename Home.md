@@ -20,7 +20,7 @@
 
 # 🗒️ 2. 기타 (Notes / Additional Info)
 
-- - [CS스터디 Redis](적용전-Redis-스터디)
+- [CS스터디 Redis](적용전-Redis-스터디)
 
 ---
 
