@@ -21,6 +21,7 @@
 # 🗒️ 2. 기타 (Notes / Additional Info)
 
 - [CS스터디 Redis](적용전-Redis-스터디)
+- [글로벌 batchsize 미팅 제안서](글로벌-batchsize-설정제안)
 
 ---
 
